@@ -24,6 +24,10 @@ Steps:
 
 * sub [LOCATION ON YOUR MACHINE] with the location of where you cloned your repository. (example: /Users/martin/projects)
 
+Access the local development site here: 
+
+        https://localhost:3000
+
 When you're ready to make a change:
 
 1. Locate an [open Issue](https://github.com/ContextualCamouflage/contextual-camouflage/issues) and assign it to yourself. Please ask any questions around the feature/bug in the Issue itself. 

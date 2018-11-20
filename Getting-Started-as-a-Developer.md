@@ -30,4 +30,4 @@ When you're ready to make a change:
 2. Make your changes and commit them. Please include tests!
 3. Run the tests and make sure they pass.
 4. Push your changes to your github fork: `git push origin fix-queries`. 
-5. Send a pull request to the [https://github.com/ContextualCamouflage/contextual-camouflage](main repository).
+5. Send a pull request to the [main repository](https://github.com/ContextualCamouflage/contextual-camouflage).
